@@ -39,7 +39,7 @@ python manage.py dumpdata --indent=4 --pks=68 --output=dumpReport.json control.r
 ```
 ﻿= pk가 68인 데이터만 dump 를 떠라~
 
-# ﻿dump 파일 shell 로 이용하기
+## ﻿dump 파일 shell 로 이용하기
 ```python
 f = open('dumpReport.json')
 temp = f.read()
