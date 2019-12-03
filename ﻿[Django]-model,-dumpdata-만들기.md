@@ -62,7 +62,7 @@ for d in dump_report:
 ```
 
 ## ﻿(번외?) .py script 파일로 처리하기 (feat, call_command)
-### cmd 명령어를 script 로 처리해서 파일 하나만 실행하면 자동으로 dump 뜨고 작업 후 복구할 수 있다
+#### cmd 명령어를 script 로 처리해서 파일 하나만 실행하면 자동으로 dump 뜨고 작업 후 복구할 수 있다
 ```python
 from django.core.management import call_command
 call_command('dumpdata', '--indent=4', '--output=test.json', 'control.report')
